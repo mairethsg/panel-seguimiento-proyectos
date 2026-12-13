@@ -1,6 +1,3 @@
 ENLACES DE ENTREGA
-
 Repositorio GitHub: https://github.com/mairethsg/panel-seguimiento-proyectos
-Enlace de despliegue: PENDIENTE DE PUBLICAR
-
 http://localhost:5173/
