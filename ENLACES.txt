@@ -1,3 +1,7 @@
 ENLACES DE ENTREGA
-Repositorio GitHub: https://github.com/mairethsg/panel-seguimiento-proyectos
+
+Repositorio GitHub:
+https://github.com/mairethsg/panel-seguimiento-proyectos
+
+Aplicación desplegada en Vercel:
 https://panel-seguimiento-proyectos.vercel.app
