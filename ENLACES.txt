@@ -1,0 +1,6 @@
+ENLACES DE ENTREGA
+
+Repositorio GitHub: https://github.com/mairethsg/panel-seguimiento-proyectos
+Enlace de despliegue: PENDIENTE DE PUBLICAR
+
+Nota: completar el enlace de despliegue después de publicar la aplicación.
