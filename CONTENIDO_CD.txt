@@ -1,0 +1,12 @@
+HABILITACION - PANEL DE SEGUIMIENTO DE PROYECTOS
+
+Contenido que debe copiarse al CD:
+1. Carpeta panel-seguimiento-proyectos con el código fuente completo (incluye src, public, package.json, vite.config.js, index.html y README.md).
+2. INFORME_HABILITACION.docx (máximo 3 páginas, completado con capturas reales).
+3. GUION_SUSTENTACION.md (material de preparación; no reemplaza la sustentación).
+4. Un archivo ENLACES.txt con el enlace real del repositorio GitHub y el enlace real del despliegue.
+
+Antes de grabar: ejecutar npm install y npm run build; abrir la aplicación; probar búsqueda, filtros, detalle, carga, error y vacío; guardar capturas reales.
+Rotular el CD con: nombre del estudiante, asignatura, docente, nombre del proyecto y fecha.
+
+IMPORTANTE: no escribir enlaces inventados. El repositorio y el despliegue deben verificarse con la cuenta del estudiante.
