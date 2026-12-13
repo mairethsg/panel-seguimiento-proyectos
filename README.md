@@ -2,6 +2,10 @@
 
 Aplicación web académica desarrollada con React 19 y Vite para consultar y hacer seguimiento a proyectos.
 
+## Enlaces
+- Repositorio: https://github.com/mairethsg/panel-seguimiento-proyectos
+- Aplicación desplegada: https://panel-seguimiento-proyectos.vercel.app
+
 ## Requisitos
 - Node.js y npm.
 
@@ -31,7 +35,4 @@ El servicio `src/services/projectService.js` usa `fetch('/proyectos.json')`, com
 ## Compilar
 Ejecutar `npm run build`. La carpeta de salida es `dist`.
 
-## Documentos de apoyo
-El repositorio incluye el informe de habilitación, guía de ejecución y guion para la sustentación. Completa el informe con tus datos y pruebas reales antes de presentarlo.
-
-Los proyectos del JSON son datos ficticios de demostración. El enlace de despliegue se añadirá cuando se publique la aplicación.
+Los proyectos del JSON son datos ficticios de demostración.
