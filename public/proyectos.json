@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sistema de inventario para la tienda",
+    "responsable": "Laura Méndez",
+    "categoria": "Desarrollo web",
+    "estado": "En progreso",
+    "avance": 65,
+    "fechaEntrega": "2026-12-20",
+    "descripcion": "Organizar los productos y controlar las entradas y salidas del inventario."
+  },
+  {
+    "id": 2,
+    "nombre": "Página informativa institucional",
+    "responsable": "Andrés Rojas",
+    "categoria": "Diseño web",
+    "estado": "Completado",
+    "avance": 100,
+    "fechaEntrega": "2026-11-28",
+    "descripcion": "Diseñar una página con información general, servicios y datos de contacto."
+  },
+  {
+    "id": 3,
+    "nombre": "Aplicación de control de gastos",
+    "responsable": "Camila Torres",
+    "categoria": "Aplicación móvil",
+    "estado": "Pendiente",
+    "avance": 0,
+    "fechaEntrega": "2027-01-15",
+    "descripcion": "Registrar gastos personales y consultar un resumen mensual."
+  },
+  {
+    "id": 4,
+    "nombre": "Actualización del portal de noticias",
+    "responsable": "Daniel Pérez",
+    "categoria": "Desarrollo web",
+    "estado": "En progreso",
+    "avance": 40,
+    "fechaEntrega": "2027-01-08",
+    "descripcion": "Mejorar la presentación de noticias y facilitar la navegación."
+  },
+  {
+    "id": 5,
+    "nombre": "Registro de asistencia académica",
+    "responsable": "Sofía Ramírez",
+    "categoria": "Gestión académica",
+    "estado": "Completado",
+    "avance": 100,
+    "fechaEntrega": "2026-12-02",
+    "descripcion": "Crear un registro sencillo para consultar la asistencia de los estudiantes."
+  },
+  {
+    "id": 6,
+    "nombre": "Catálogo digital de productos",
+    "responsable": "Mateo Silva",
+    "categoria": "Diseño web",
+    "estado": "Pendiente",
+    "avance": 0,
+    "fechaEntrega": "2027-02-10",
+    "descripcion": "Mostrar productos organizados por categorías con información básica."
+  }
+]
